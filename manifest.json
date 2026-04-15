@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "X to xcancel Redirector",
+  "version": "1.0",
+  "description": "Automatically redirects x.com URLs to xcancel.com",
+  "permissions": [
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "*://x.com/*",
+    "*://www.x.com/*",
+    "*://twitter.com/*",
+    "*://www.twitter.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

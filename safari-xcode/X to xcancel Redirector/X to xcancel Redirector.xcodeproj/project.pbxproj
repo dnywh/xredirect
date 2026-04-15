@@ -1,0 +1,615 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		308010782F8F46EE002E4A93 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308010772F8F46EE002E4A93 /* AppDelegate.swift */; };
+		3080107C2F8F46EE002E4A93 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 3080107A2F8F46EE002E4A93 /* Main.html */; };
+		3080107E2F8F46EE002E4A93 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 3080107D2F8F46EE002E4A93 /* Icon.png */; };
+		308010802F8F46EE002E4A93 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 3080107F2F8F46EE002E4A93 /* Style.css */; };
+		308010822F8F46EE002E4A93 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 308010812F8F46EE002E4A93 /* Script.js */; };
+		308010842F8F46EE002E4A93 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308010832F8F46EE002E4A93 /* ViewController.swift */; };
+		308010872F8F46EE002E4A93 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308010852F8F46EE002E4A93 /* Main.storyboard */; };
+		308010892F8F46EF002E4A93 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 308010882F8F46EF002E4A93 /* Assets.xcassets */; };
+		308010902F8F46EF002E4A93 /* X to xcancel Redirector Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3080108F2F8F46EF002E4A93 /* X to xcancel Redirector Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		308010952F8F46EF002E4A93 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308010942F8F46EF002E4A93 /* SafariWebExtensionHandler.swift */; };
+		308010A42F8F46F0002E4A93 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 308010A12F8F46F0002E4A93 /* background.js */; };
+		308010A52F8F46F0002E4A93 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 308010A22F8F46F0002E4A93 /* README.md */; };
+		308010A62F8F46F0002E4A93 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 308010A32F8F46F0002E4A93 /* manifest.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		308010912F8F46EF002E4A93 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3080106C2F8F46EE002E4A93 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3080108E2F8F46EF002E4A93;
+			remoteInfo = "X to xcancel Redirector Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3080109C2F8F46EF002E4A93 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				308010902F8F46EF002E4A93 /* X to xcancel Redirector Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		308010742F8F46EE002E4A93 /* X to xcancel Redirector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "X to xcancel Redirector.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		308010772F8F46EE002E4A93 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3080107B2F8F46EE002E4A93 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		3080107D2F8F46EE002E4A93 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		3080107F2F8F46EE002E4A93 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		308010812F8F46EE002E4A93 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		308010832F8F46EE002E4A93 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		308010862F8F46EE002E4A93 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		308010882F8F46EF002E4A93 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3080108A2F8F46EF002E4A93 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3080108F2F8F46EF002E4A93 /* X to xcancel Redirector Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "X to xcancel Redirector Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		308010942F8F46EF002E4A93 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		308010962F8F46EF002E4A93 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		308010A12F8F46F0002E4A93 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		308010A22F8F46F0002E4A93 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = Resources/README.md; sourceTree = "<group>"; };
+		308010A32F8F46F0002E4A93 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		308010712F8F46EE002E4A93 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3080108C2F8F46EF002E4A93 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3080106B2F8F46EE002E4A93 = {
+			isa = PBXGroup;
+			children = (
+				308010762F8F46EE002E4A93 /* X to xcancel Redirector */,
+				308010932F8F46EF002E4A93 /* X to xcancel Redirector Extension */,
+				308010752F8F46EE002E4A93 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		308010752F8F46EE002E4A93 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				308010742F8F46EE002E4A93 /* X to xcancel Redirector.app */,
+				3080108F2F8F46EF002E4A93 /* X to xcancel Redirector Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		308010762F8F46EE002E4A93 /* X to xcancel Redirector */ = {
+			isa = PBXGroup;
+			children = (
+				308010772F8F46EE002E4A93 /* AppDelegate.swift */,
+				308010832F8F46EE002E4A93 /* ViewController.swift */,
+				308010852F8F46EE002E4A93 /* Main.storyboard */,
+				308010882F8F46EF002E4A93 /* Assets.xcassets */,
+				3080108A2F8F46EF002E4A93 /* Info.plist */,
+				308010792F8F46EE002E4A93 /* Resources */,
+			);
+			path = "X to xcancel Redirector";
+			sourceTree = "<group>";
+		};
+		308010792F8F46EE002E4A93 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3080107A2F8F46EE002E4A93 /* Main.html */,
+				3080107D2F8F46EE002E4A93 /* Icon.png */,
+				3080107F2F8F46EE002E4A93 /* Style.css */,
+				308010812F8F46EE002E4A93 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		308010932F8F46EF002E4A93 /* X to xcancel Redirector Extension */ = {
+			isa = PBXGroup;
+			children = (
+				308010A02F8F46F0002E4A93 /* Resources */,
+				308010942F8F46EF002E4A93 /* SafariWebExtensionHandler.swift */,
+				308010962F8F46EF002E4A93 /* Info.plist */,
+			);
+			path = "X to xcancel Redirector Extension";
+			sourceTree = "<group>";
+		};
+		308010A02F8F46F0002E4A93 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				308010A12F8F46F0002E4A93 /* background.js */,
+				308010A22F8F46F0002E4A93 /* README.md */,
+				308010A32F8F46F0002E4A93 /* manifest.json */,
+			);
+			name = Resources;
+			path = "X to xcancel Redirector Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		308010732F8F46EE002E4A93 /* X to xcancel Redirector */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3080109D2F8F46EF002E4A93 /* Build configuration list for PBXNativeTarget "X to xcancel Redirector" */;
+			buildPhases = (
+				308010702F8F46EE002E4A93 /* Sources */,
+				308010712F8F46EE002E4A93 /* Frameworks */,
+				308010722F8F46EE002E4A93 /* Resources */,
+				3080109C2F8F46EF002E4A93 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				308010922F8F46EF002E4A93 /* PBXTargetDependency */,
+			);
+			name = "X to xcancel Redirector";
+			packageProductDependencies = (
+			);
+			productName = "X to xcancel Redirector";
+			productReference = 308010742F8F46EE002E4A93 /* X to xcancel Redirector.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3080108E2F8F46EF002E4A93 /* X to xcancel Redirector Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 308010992F8F46EF002E4A93 /* Build configuration list for PBXNativeTarget "X to xcancel Redirector Extension" */;
+			buildPhases = (
+				3080108B2F8F46EF002E4A93 /* Sources */,
+				3080108C2F8F46EF002E4A93 /* Frameworks */,
+				3080108D2F8F46EF002E4A93 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "X to xcancel Redirector Extension";
+			packageProductDependencies = (
+			);
+			productName = "X to xcancel Redirector Extension";
+			productReference = 3080108F2F8F46EF002E4A93 /* X to xcancel Redirector Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3080106C2F8F46EE002E4A93 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					308010732F8F46EE002E4A93 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					3080108E2F8F46EF002E4A93 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 3080106F2F8F46EE002E4A93 /* Build configuration list for PBXProject "X to xcancel Redirector" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3080106B2F8F46EE002E4A93;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 308010752F8F46EE002E4A93 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				308010732F8F46EE002E4A93 /* X to xcancel Redirector */,
+				3080108E2F8F46EF002E4A93 /* X to xcancel Redirector Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		308010722F8F46EE002E4A93 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3080107E2F8F46EE002E4A93 /* Icon.png in Resources */,
+				308010872F8F46EE002E4A93 /* Main.storyboard in Resources */,
+				308010822F8F46EE002E4A93 /* Script.js in Resources */,
+				3080107C2F8F46EE002E4A93 /* Main.html in Resources */,
+				308010892F8F46EF002E4A93 /* Assets.xcassets in Resources */,
+				308010802F8F46EE002E4A93 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3080108D2F8F46EF002E4A93 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				308010A52F8F46F0002E4A93 /* README.md in Resources */,
+				308010A62F8F46F0002E4A93 /* manifest.json in Resources */,
+				308010A42F8F46F0002E4A93 /* background.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		308010702F8F46EE002E4A93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				308010842F8F46EE002E4A93 /* ViewController.swift in Sources */,
+				308010782F8F46EE002E4A93 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3080108B2F8F46EF002E4A93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				308010952F8F46EF002E4A93 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		308010922F8F46EF002E4A93 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3080108E2F8F46EF002E4A93 /* X to xcancel Redirector Extension */;
+			targetProxy = 308010912F8F46EF002E4A93 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		3080107A2F8F46EE002E4A93 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3080107B2F8F46EE002E4A93 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		308010852F8F46EE002E4A93 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				308010862F8F46EE002E4A93 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		308010972F8F46EF002E4A93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		308010982F8F46EF002E4A93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		3080109A2F8F46EF002E4A93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "X to xcancel Redirector Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "X to xcancel Redirector Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.xredirect.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3080109B2F8F46EF002E4A93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "X to xcancel Redirector Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "X to xcancel Redirector Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.xredirect.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3080109E2F8F46EF002E4A93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "X to xcancel Redirector/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "X to xcancel Redirector";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.xredirect;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3080109F2F8F46EF002E4A93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "X to xcancel Redirector/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "X to xcancel Redirector";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.xredirect;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3080106F2F8F46EE002E4A93 /* Build configuration list for PBXProject "X to xcancel Redirector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				308010972F8F46EF002E4A93 /* Debug */,
+				308010982F8F46EF002E4A93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		308010992F8F46EF002E4A93 /* Build configuration list for PBXNativeTarget "X to xcancel Redirector Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3080109A2F8F46EF002E4A93 /* Debug */,
+				3080109B2F8F46EF002E4A93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3080109D2F8F46EF002E4A93 /* Build configuration list for PBXNativeTarget "X to xcancel Redirector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3080109E2F8F46EF002E4A93 /* Debug */,
+				3080109F2F8F46EF002E4A93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3080106C2F8F46EE002E4A93 /* Project object */;
+}
