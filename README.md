@@ -23,6 +23,8 @@ https://xcancel.com/user/status/123
 
 The root `manifest.json` is the Chrome Manifest V3 extension.
 
+This extension does not declare a browser action, so it should not add its own toolbar button.
+
 ## Safari
 
 Safari extensions must be wrapped in a signed macOS app. This repo includes a generated Xcode wrapper in `safari-xcode`, plus the portable Safari WebExtension source in `safari`.
@@ -37,6 +39,8 @@ To use the included wrapper:
 6. Product > Clean Build Folder.
 7. Product > Run.
 8. Open Safari Settings > Extensions and enable the extension.
+
+The extension does not declare a Safari toolbar action. It still appears in Safari's extension settings, but it should not add a dedicated toolbar button.
 
 A paid Apple Developer Program membership is not required for local use. A personal Apple ID team works for building and running it locally. Publishing to the App Store requires an Apple Developer Program membership.
 
