@@ -1,8 +1,8 @@
 //
 //  SafariWebExtensionHandler.swift
-//  X to xcancel Redirector Extension
+//  Shared (Extension)
 //
-//  Created by Danny White on 15/4/2026.
+//  Created by Danny White on 21/4/2026.
 //
 
 import SafariServices

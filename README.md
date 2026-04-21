@@ -27,27 +27,53 @@ This extension does not declare a browser action, so it should not add its own t
 
 ## Safari
 
-Safari extensions must be wrapped in a signed macOS app. This repo includes a generated Xcode wrapper in `safari-xcode`, plus the portable Safari WebExtension source in `safari`.
+Safari extensions must be wrapped in a signed Apple app. This repo includes a generated Xcode wrapper in `safari-xcode`, plus the portable Safari WebExtension source in `safari`.
 
-To use the included wrapper:
+Open `safari-xcode/X to xcancel Redirector/X to xcancel Redirector.xcodeproj` in Xcode, select the `X to xcancel Redirector` project, and set your own bundle identifier prefix and Apple team for both the app target and the extension target.
 
-1. Open `safari-xcode/X to xcancel Redirector/X to xcancel Redirector.xcodeproj` in Xcode.
-2. Select the `X to xcancel Redirector` project.
-3. For both targets, choose your Apple ID team under Signing & Capabilities.
-4. If Xcode asks, change the app bundle identifier to one you own, such as `com.yourname.xredirect`.
-5. Set the extension bundle identifier to the same prefix with `.Extension` appended, such as `com.yourname.xredirect.Extension`.
-6. Product > Clean Build Folder.
-7. Product > Run.
-8. Open Safari Settings > Extensions and enable the extension.
+Use matching identifiers such as:
+
+- app: `com.yourname.xredirect`
+- extension: `com.yourname.xredirect.Extension`
 
 The extension does not declare a Safari toolbar action. It still appears in Safari's extension settings, but it should not add a dedicated toolbar button.
 
-A paid Apple Developer Program membership is not required for local use. A personal Apple ID team works for building and running it locally. Publishing to the App Store requires an Apple Developer Program membership.
+### macOS
+
+1. Choose the `X to xcancel Redirector (macOS)` scheme.
+2. Choose your Apple ID team for both macOS targets under Signing & Capabilities.
+3. Product > Clean Build Folder.
+4. Product > Run.
+5. Open Safari Settings > Extensions and enable the extension.
+
+A personal Apple ID team is enough for local macOS use.
+
+### iOS and iPadOS
+
+1. Choose the `X to xcancel Redirector (iOS)` scheme.
+2. Choose your Apple ID team for both iOS targets under Signing & Capabilities.
+3. Product > Clean Build Folder.
+4. Pick an iPhone/iPad simulator or a connected device, then Product > Run.
+5. On the simulator or device, open the container app once if needed.
+6. Enable the extension in either:
+   - Settings > Apps > Safari > Extensions, or
+   - Safari > menu button > Extensions
+7. Allow it for `x.com` and `twitter.com` if Safari asks.
+
+According to Apple's Safari Web Extensions docs, you can test in the iOS simulator without joining the Apple Developer Program, but testing on a physical iPhone or iPad requires Apple Developer Program membership.
+
+If Xcode complains that no iPhone simulator runtimes are available, install one in Xcode's platform/components settings and try the iOS scheme again.
 
 If you want to regenerate the Safari wrapper from source:
 
 ```sh
-xcrun safari-web-extension-converter ./safari --app-name "X to xcancel Redirector" --macos-only --copy-resources
+xcrun safari-web-extension-converter ./safari --app-name "X to xcancel Redirector" --copy-resources
+```
+
+For an iOS-only wrapper, use:
+
+```sh
+xcrun safari-web-extension-converter ./safari --app-name "X to xcancel Redirector" --ios-only --copy-resources
 ```
 
 ## Development

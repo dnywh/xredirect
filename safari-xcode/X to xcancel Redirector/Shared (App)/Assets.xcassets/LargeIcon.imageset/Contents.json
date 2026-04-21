@@ -1,23 +1,25 @@
 {
   "images" : [
     {
-      "filename" : "icon-128.png",
       "idiom" : "universal",
-      "scale" : "1x"
+      "scale" : "1x",
+      "filename" : "icon-128.png"
     },
     {
-      "filename" : "icon-256.png",
       "idiom" : "universal",
       "scale" : "2x"
+      ,
+      "filename" : "icon-256.png"
     },
     {
-      "filename" : "icon-512.png",
       "idiom" : "universal",
       "scale" : "3x"
+      ,
+      "filename" : "icon-384.png"
     }
   ],
   "info" : {
-    "author" : "xcode",
-    "version" : 1
+    "version" : 1,
+    "author" : "xcode"
   }
 }
